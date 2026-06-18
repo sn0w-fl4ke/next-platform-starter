@@ -3,6 +3,8 @@ import { Card } from 'components/card';
 import { Markdown } from 'components/markdown';
 import { SubmitButton } from 'components/submit-button';
 
+export const dynamic = 'force-dynamic';
+
 export const metadata = {
     title: 'On-Demand Revalidation'
 };
